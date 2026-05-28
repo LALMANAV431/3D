@@ -1,0 +1,31 @@
+# MetaGPT configuration for the TourFlow project.
+# Copy to ~/.metagpt/config2.yaml and fill the API keys.
+# Docs: https://github.com/FoundationAgents/MetaGPT
+
+llm:
+  api_type: "openai"        # openai | anthropic | azure | gemini | ollama
+  model: "gpt-4o"
+  base_url: "https://api.openai.com/v1"
+  api_key: "${OPENAI_API_KEY}"
+  max_token: 4096
+  temperature: 0.2
+
+# Optional: Anthropic / Claude
+# llm:
+#   api_type: "anthropic"
+#   model: "claude-3-5-sonnet-20241022"
+#   api_key: "${ANTHROPIC_API_KEY}"
+
+workspace:
+  path: "./workspace"
+  use_curr_workspace: true
+
+repair_llm_output: true
+
+project:
+  name: "TourFlow"
+  description: >
+    Premium SaaS for creating photorealistic 3D virtual tours of real estate
+    properties. Stack: Next.js 14 (App Router), Supabase, PlayCanvas,
+    SuperSplat, RunPod GPU.
+  language: "en"

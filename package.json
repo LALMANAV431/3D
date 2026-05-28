@@ -1,0 +1,53 @@
+{
+  "name": "tourflow",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TourFlow — Premium Real Estate 3D Virtual Tour SaaS Platform",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@supabase/supabase-js": "^2.45.0",
+    "@supabase/auth-helpers-nextjs": "^0.10.0",
+    "@supabase/ssr": "^0.4.0",
+    "playcanvas": "^1.73.0",
+    "framer-motion": "^11.3.0",
+    "lucide-react": "^0.417.0",
+    "zustand": "^4.5.4",
+    "react-dropzone": "^14.2.3",
+    "react-hook-form": "^7.52.1",
+    "zod": "^3.23.8",
+    "@hookform/resolvers": "^3.9.0",
+    "recharts": "^2.12.7",
+    "canvas-confetti": "^1.9.3",
+    "tus-js-client": "^4.1.0",
+    "inngest": "^3.22.0",
+    "resend": "^3.5.0",
+    "posthog-js": "^1.154.0",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^2.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@types/canvas-confetti": "^1.6.4",
+    "tailwindcss": "^3.4.7",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.40",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "14.2.5"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}

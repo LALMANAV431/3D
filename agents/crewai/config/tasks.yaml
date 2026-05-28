@@ -1,0 +1,72 @@
+# CrewAI task definitions for TourFlow.
+# Docs: https://docs.crewai.com
+
+design_system_task:
+  description: >
+    Create a complete design system for TourFlow including the colour
+    palette (Indigo #6366f1 → Violet #8b5cf6), typography (Inter +
+    Cal Sans), spacing scale, and component specifications for dark
+    and light modes.
+  expected_output: >
+    A detailed `docs/design-system.md` file with colour variables,
+    typography scale, spacing tokens, and example component designs.
+  agent: ui_ux_designer
+
+landing_page_task:
+  description: >
+    Design and build the landing page (/) with a hero section, 3D model
+    preview, features grid, pricing cards, testimonials, and CTA
+    sections using Framer Motion animations.
+  expected_output: >
+    Complete `app/(marketing)/page.tsx` with all sections, animations,
+    and responsive breakpoints.
+  agent: frontend_engineer
+
+dashboard_page_task:
+  description: >
+    Build the authenticated dashboard at /dashboard with welcome message,
+    stats cards (Tours, Views, Storage), a "Create new tour" CTA, and
+    a recent-tours grid with thumbnails.
+  expected_output: >
+    `app/(app)/dashboard/page.tsx` plus reusable components in
+    `components/dashboard/`.
+  agent: frontend_engineer
+
+three_d_viewer_task:
+  description: >
+    Build the PlayCanvas 3D viewer component that loads .ply Gaussian
+    Splat files from Supabase Storage with orbit controls, zoom,
+    fullscreen, VR mode, and a quality toggle.
+  expected_output: >
+    Production-ready `components/3d/PlayCanvasViewer.tsx` with all
+    controls and WebXR support.
+  agent: three_d_engineer
+
+backend_api_task:
+  description: >
+    Implement Next.js API routes for upload, processing, tours CRUD,
+    and the SuperSplat webhook. Include Zod validation, rate limiting,
+    error handling, and HMAC signature verification on the webhook.
+  expected_output: >
+    Routes under `app/api/` and helpers under `lib/api/`.
+  agent: backend_engineer
+
+seo_optimization_task:
+  description: >
+    Implement comprehensive SEO for all routes including metadata,
+    OpenGraph, Twitter Cards, JSON-LD structured data, sitemap.xml,
+    and robots.txt.
+  expected_output: >
+    `app/layout.tsx` metadata, `app/sitemap.ts`, `app/robots.ts`, and
+    JSON-LD blocks on key pages.
+  agent: seo_specialist
+
+qa_strategy_task:
+  description: >
+    Create a comprehensive testing strategy for TourFlow including
+    Vitest unit tests for API routes, React Testing Library component
+    tests, Playwright E2E for upload + viewer flows, and a Lighthouse
+    CI configuration.
+  expected_output: >
+    `docs/qa-plan.md` plus example test files under `tests/`.
+  agent: qa_engineer

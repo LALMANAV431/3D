@@ -1,0 +1,20 @@
+# Aider configuration for the TourFlow project.
+# Place at .aider.conf.yml in the repo root, or invoke as:
+#   aider --config agents/aider/aider.conf.yml
+# Docs: https://aider.chat
+
+model: gpt-4o
+weak-model: gpt-4o-mini
+edit-format: diff
+auto-commits: true
+dirty-commits: false
+attribute-author: true
+attribute-committer: true
+gitignore: true
+read:
+  - docs/PRD.md
+  - docs/architecture.md
+  - docs/design-system.md
+  - supabase/schema.sql
+test-cmd: npm run lint && npx tsc --noEmit
+lint-cmd: npm run lint
